@@ -1,0 +1,24 @@
+# GUI
+PyQt6>=6.4.0
+
+# LLM inference (via Ollama REST API)
+requests>=2.28.0
+
+# Speech-to-Text
+faster-whisper>=0.10.0
+numpy>=1.24.0
+
+# Audio recording and playback (cross-platform, replaces arecord/pw-play)
+sounddevice>=0.4.6
+
+# Text-to-Speech (Piper TTS - fast, local, Python 3.12 compatible)
+piper-tts>=1.2.0
+
+# Web Search
+ddgs>=0.1.0
+
+# Wikipedia
+wikipedia>=1.4.0
+
+# Windows startup shortcut creation
+pywin32>=306; sys_platform == "win32"
